@@ -259,9 +259,10 @@ def menu():
     print(BANNER)
 
     print(f"{W}Enter target:{N}", end=" ")
-    url = input() ip = input()
-
-    print(f"{W}Enter port:{N}", end=" ")
+    url = input()
+    ip = input()
+    
+  print(f"{W}Enter port:{N}", end=" ")
     port = int(input().strip())
 
     print(f"{W}Enter number of packets:{N}", end=" ")
